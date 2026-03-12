@@ -1,0 +1,19 @@
+# ── Core LangChain ──────────────────────────────────────────────────────────
+langchain>=1.0.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+
+# ── Ollama integration (replaces deprecated langchain_community.llms.Ollama) ─
+langchain-ollama>=0.3.0
+
+# ── Vector store (chromadb 1.x compatible) ──────────────────────────────────
+langchain-chroma>=0.2.0
+chromadb>=1.0.0
+
+# ── Web UI ───────────────────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.0.0
+
+# ── Optional: FAISS for faster local similarity search ──────────────────────
+# faiss-cpu>=1.7.4
